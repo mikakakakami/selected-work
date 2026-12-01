@@ -7,11 +7,12 @@ I work on reliable distributed systems, applied machine learning, and research t
 | Project | What I worked on | Evidence |
 | --- | --- | --- |
 | [Resilient consensus in vehicular networks](resilient-consensus.md) | Topology reconfiguration, exact graph certification, and simulation analysis as second author | Experiment tables, a results figure, and runnable Python examples |
-| [ScholarMind V2.0](scholarmind.md) | Nine-stage research workflow and DeepResearch development | Workflow and recovery example · [Source code](https://github.com/mikakakakami/ScholarMind-V2.0) |
-| [Fashion-MNIST transfer learning](fashion-mnist.md) | Team benchmark of a custom residual CNN and pretrained classifiers | Archived model comparison and evaluation protocol |
+| [ScholarMind V2.0](scholarmind.md) | Nine-stage research workflow and DeepResearch development | [Workflow walkthrough](scholarmind-demo.md) · [Source code](https://github.com/mikakakakami/ScholarMind-V2.0) |
+| [Fashion-MNIST transfer learning](fashion-mnist.md) | Team benchmark of a custom residual CNN and pretrained classifiers | Final notebook results, validation protocol, and confusion matrix |
+| [Bayesian modeling of CO₂ emissions](bayesian-co2.md) | MCMC diagnostics and posterior interpretation | Original results and a runnable Python companion |
 | [Multimodal fraud prevention](fraud-prevention.md) | Warning-to-action flow, user guidance, and multimodal evaluation | 54-case evaluation design · [Source code](https://github.com/mikakakakami/anti-fraud-mobile-app) |
 
-## Run the examples
+## Run the consensus examples
 
 From the repository root, use Python 3.9 or later. Both examples use the standard library.
 
