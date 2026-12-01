@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-labelledby="title description">
+  <title id="title">Six-fault simulation on 20 nodes</title>
+  <desc id="description">Out of 60 trials per method, the random baseline succeeded 11 times, standard GSR succeeded 60 times, and V-GSR succeeded 59 times. Horizontal marks show 95% Wilson confidence intervals.</desc>
+  <rect width="880" height="306" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#202c3b">
+    <text x="190" y="34" font-size="22" font-weight="700">Six-fault simulation on 20 nodes</text>
+    <path d="M 190 58 V 237" stroke="#dbe2ec"/><text x="190" y="262" text-anchor="middle">0%</text>
+    <path d="M 292 58 V 237" stroke="#dbe2ec"/><text x="292" y="262" text-anchor="middle">20%</text>
+    <path d="M 394 58 V 237" stroke="#dbe2ec"/><text x="394" y="262" text-anchor="middle">40%</text>
+    <path d="M 496 58 V 237" stroke="#dbe2ec"/><text x="496" y="262" text-anchor="middle">60%</text>
+    <path d="M 598 58 V 237" stroke="#dbe2ec"/><text x="598" y="262" text-anchor="middle">80%</text>
+    <path d="M 700 58 V 237" stroke="#dbe2ec"/><text x="700" y="262" text-anchor="middle">100%</text>
+    <text x="172" y="91" text-anchor="end">Erdős–Rényi baseline</text>
+    <path d="M 243.84427 86 H 342.592 M 243.84427 81 v 10 M 342.592 81 v 10" stroke="#52627a" stroke-width="2.5"/>
+    <circle cx="283.49983" cy="86" r="5" fill="#52627a"/><text x="732" y="91" fill="#52627a">18.3% (11/60)</text>
+    <text x="172" y="154" text-anchor="end">Standard GSR</text>
+    <path d="M 669.3117699999999 149 H 700 M 669.3117699999999 144 v 10 M 700 144 v 10" stroke="#655b9e" stroke-width="2.5"/>
+    <circle cx="700" cy="149" r="5" fill="#655b9e"/><text x="732" y="154" fill="#655b9e">100.0% (60/60)</text>
+    <text x="172" y="217" text-anchor="end">V-GSR</text>
+    <path d="M 654.8369499999999 212 H 698.4955 M 654.8369499999999 207 v 10 M 698.4955 207 v 10" stroke="#146a67" stroke-width="2.5"/>
+    <circle cx="691.49983" cy="212" r="5" fill="#146a67"/><text x="732" y="217" fill="#146a67">98.3% (59/60)</text>
+    <text x="190" y="289">Task success rate with 95% Wilson intervals</text>
+  </g>
+</svg>
