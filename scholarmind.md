@@ -26,3 +26,5 @@ flowchart TD
 ## Example scenario
 
 A researcher selects a proposal after reviewing the literature and starts an experiment. If the run is interrupted, the saved proposal, code, and logs show what was planned and which intermediate outputs are already available. The researcher can resume from those artifacts and review the sources that informed the proposal.
+
+[Read the worked workflow walkthrough](scholarmind-demo.md) to see proposal screening, experiment planning, and how a pending step can resume after interruption.
