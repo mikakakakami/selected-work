@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="590" viewBox="0 0 750 590" role="img" aria-labelledby="t">
+<title id="t">Fashion-MNIST final ensemble: row-normalized confusion matrix</title>
+<rect width="750" height="590" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#1f3149" font-size="14">
+<text x="137" y="33" font-size="22" font-weight="bold">Fashion-MNIST · selected ensemble</text>
+<text x="137" y="55" fill="#4b627d">Normalized across true labels · ratios rounded to two decimals</text>
+<text x="127" y="98" text-anchor="end">T-shirt/top</text>
+<rect x="137" y="73" width="58" height="40" fill="#193e6f"/><text x="166" y="98" fill="#ffffff" text-anchor="middle">0.90</text>
+<rect x="196" y="73" width="58" height="40" fill="#f4f9fd"/><text x="225" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="73" width="58" height="40" fill="#d4dee8"/><text x="284" y="98" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="314" y="73" width="58" height="40" fill="#d4dee8"/><text x="343" y="98" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="373" y="73" width="58" height="40" fill="#f4f9fd"/><text x="402" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="73" width="58" height="40" fill="#f4f9fd"/><text x="461" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="73" width="58" height="40" fill="#a7b7cb"/><text x="520" y="98" fill="#1f3149" text-anchor="middle">0.08</text>
+<rect x="550" y="73" width="58" height="40" fill="#f4f9fd"/><text x="579" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="73" width="58" height="40" fill="#f4f9fd"/><text x="638" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="73" width="58" height="40" fill="#f4f9fd"/><text x="697" y="98" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="139" text-anchor="end">Trouser</text>
+<rect x="137" y="114" width="58" height="40" fill="#f4f9fd"/><text x="166" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="114" width="58" height="40" fill="#103669"/><text x="225" y="139" fill="#ffffff" text-anchor="middle">0.99</text>
+<rect x="255" y="114" width="58" height="40" fill="#f4f9fd"/><text x="284" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="314" y="114" width="58" height="40" fill="#d4dee8"/><text x="343" y="139" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="373" y="114" width="58" height="40" fill="#f4f9fd"/><text x="402" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="114" width="58" height="40" fill="#f4f9fd"/><text x="461" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="114" width="58" height="40" fill="#f4f9fd"/><text x="520" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="550" y="114" width="58" height="40" fill="#f4f9fd"/><text x="579" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="114" width="58" height="40" fill="#f4f9fd"/><text x="638" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="114" width="58" height="40" fill="#f4f9fd"/><text x="697" y="139" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="180" text-anchor="end">Pullover</text>
+<rect x="137" y="155" width="58" height="40" fill="#d4dee8"/><text x="166" y="180" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="196" y="155" width="58" height="40" fill="#f4f9fd"/><text x="225" y="180" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="155" width="58" height="40" fill="#163b6d"/><text x="284" y="180" fill="#ffffff" text-anchor="middle">0.93</text>
+<rect x="314" y="155" width="58" height="40" fill="#d4dee8"/><text x="343" y="180" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="373" y="155" width="58" height="40" fill="#c9d5e1"/><text x="402" y="180" fill="#1f3149" text-anchor="middle">0.02</text>
+<rect x="432" y="155" width="58" height="40" fill="#f4f9fd"/><text x="461" y="180" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="155" width="58" height="40" fill="#c1cedc"/><text x="520" y="180" fill="#1f3149" text-anchor="middle">0.03</text>
+<rect x="550" y="155" width="58" height="40" fill="#f4f9fd"/><text x="579" y="180" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="155" width="58" height="40" fill="#f4f9fd"/><text x="638" y="180" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="155" width="58" height="40" fill="#f4f9fd"/><text x="697" y="180" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="221" text-anchor="end">Dress</text>
+<rect x="137" y="196" width="58" height="40" fill="#d4dee8"/><text x="166" y="221" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="196" y="196" width="58" height="40" fill="#f4f9fd"/><text x="225" y="221" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="196" width="58" height="40" fill="#d4dee8"/><text x="284" y="221" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="314" y="196" width="58" height="40" fill="#14396b"/><text x="343" y="221" fill="#ffffff" text-anchor="middle">0.95</text>
+<rect x="373" y="196" width="58" height="40" fill="#d4dee8"/><text x="402" y="221" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="432" y="196" width="58" height="40" fill="#f4f9fd"/><text x="461" y="221" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="196" width="58" height="40" fill="#c9d5e1"/><text x="520" y="221" fill="#1f3149" text-anchor="middle">0.02</text>
+<rect x="550" y="196" width="58" height="40" fill="#f4f9fd"/><text x="579" y="221" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="196" width="58" height="40" fill="#f4f9fd"/><text x="638" y="221" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="196" width="58" height="40" fill="#f4f9fd"/><text x="697" y="221" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="262" text-anchor="end">Coat</text>
+<rect x="137" y="237" width="58" height="40" fill="#f4f9fd"/><text x="166" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="237" width="58" height="40" fill="#f4f9fd"/><text x="225" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="237" width="58" height="40" fill="#c9d5e1"/><text x="284" y="262" fill="#1f3149" text-anchor="middle">0.02</text>
+<rect x="314" y="237" width="58" height="40" fill="#c9d5e1"/><text x="343" y="262" fill="#1f3149" text-anchor="middle">0.02</text>
+<rect x="373" y="237" width="58" height="40" fill="#173c6d"/><text x="402" y="262" fill="#ffffff" text-anchor="middle">0.92</text>
+<rect x="432" y="237" width="58" height="40" fill="#f4f9fd"/><text x="461" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="237" width="58" height="40" fill="#c1cedc"/><text x="520" y="262" fill="#1f3149" text-anchor="middle">0.03</text>
+<rect x="550" y="237" width="58" height="40" fill="#f4f9fd"/><text x="579" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="237" width="58" height="40" fill="#f4f9fd"/><text x="638" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="237" width="58" height="40" fill="#f4f9fd"/><text x="697" y="262" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="303" text-anchor="end">Sandal</text>
+<rect x="137" y="278" width="58" height="40" fill="#f4f9fd"/><text x="166" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="278" width="58" height="40" fill="#f4f9fd"/><text x="225" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="278" width="58" height="40" fill="#f4f9fd"/><text x="284" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="314" y="278" width="58" height="40" fill="#f4f9fd"/><text x="343" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="373" y="278" width="58" height="40" fill="#f4f9fd"/><text x="402" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="278" width="58" height="40" fill="#103669"/><text x="461" y="303" fill="#ffffff" text-anchor="middle">0.99</text>
+<rect x="491" y="278" width="58" height="40" fill="#f4f9fd"/><text x="520" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="550" y="278" width="58" height="40" fill="#d4dee8"/><text x="579" y="303" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="609" y="278" width="58" height="40" fill="#f4f9fd"/><text x="638" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="278" width="58" height="40" fill="#f4f9fd"/><text x="697" y="303" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="344" text-anchor="end">Shirt</text>
+<rect x="137" y="319" width="58" height="40" fill="#abbbce"/><text x="166" y="344" fill="#1f3149" text-anchor="middle">0.07</text>
+<rect x="196" y="319" width="58" height="40" fill="#f4f9fd"/><text x="225" y="344" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="319" width="58" height="40" fill="#bbc8d8"/><text x="284" y="344" fill="#1f3149" text-anchor="middle">0.04</text>
+<rect x="314" y="319" width="58" height="40" fill="#c9d5e1"/><text x="343" y="344" fill="#1f3149" text-anchor="middle">0.02</text>
+<rect x="373" y="319" width="58" height="40" fill="#b0bfd1"/><text x="402" y="344" fill="#1f3149" text-anchor="middle">0.06</text>
+<rect x="432" y="319" width="58" height="40" fill="#f4f9fd"/><text x="461" y="344" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="319" width="58" height="40" fill="#234675"/><text x="520" y="344" fill="#ffffff" text-anchor="middle">0.81</text>
+<rect x="550" y="319" width="58" height="40" fill="#f4f9fd"/><text x="579" y="344" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="319" width="58" height="40" fill="#f4f9fd"/><text x="638" y="344" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="319" width="58" height="40" fill="#f4f9fd"/><text x="697" y="344" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="385" text-anchor="end">Sneaker</text>
+<rect x="137" y="360" width="58" height="40" fill="#f4f9fd"/><text x="166" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="360" width="58" height="40" fill="#f4f9fd"/><text x="225" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="360" width="58" height="40" fill="#f4f9fd"/><text x="284" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="314" y="360" width="58" height="40" fill="#f4f9fd"/><text x="343" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="373" y="360" width="58" height="40" fill="#f4f9fd"/><text x="402" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="360" width="58" height="40" fill="#d4dee8"/><text x="461" y="385" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="491" y="360" width="58" height="40" fill="#f4f9fd"/><text x="520" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="550" y="360" width="58" height="40" fill="#113769"/><text x="579" y="385" fill="#ffffff" text-anchor="middle">0.98</text>
+<rect x="609" y="360" width="58" height="40" fill="#f4f9fd"/><text x="638" y="385" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="360" width="58" height="40" fill="#d4dee8"/><text x="697" y="385" fill="#1f3149" text-anchor="middle">0.01</text>
+<text x="127" y="426" text-anchor="end">Bag</text>
+<rect x="137" y="401" width="58" height="40" fill="#f4f9fd"/><text x="166" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="401" width="58" height="40" fill="#f4f9fd"/><text x="225" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="401" width="58" height="40" fill="#f4f9fd"/><text x="284" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="314" y="401" width="58" height="40" fill="#f4f9fd"/><text x="343" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="373" y="401" width="58" height="40" fill="#f4f9fd"/><text x="402" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="401" width="58" height="40" fill="#f4f9fd"/><text x="461" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="491" y="401" width="58" height="40" fill="#f4f9fd"/><text x="520" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="550" y="401" width="58" height="40" fill="#f4f9fd"/><text x="579" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="609" y="401" width="58" height="40" fill="#0f3568"/><text x="638" y="426" fill="#ffffff" text-anchor="middle">1.00</text>
+<rect x="668" y="401" width="58" height="40" fill="#f4f9fd"/><text x="697" y="426" fill="#1f3149" text-anchor="middle">0.00</text>
+<text x="127" y="467" text-anchor="end">Ankle boot</text>
+<rect x="137" y="442" width="58" height="40" fill="#f4f9fd"/><text x="166" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="196" y="442" width="58" height="40" fill="#f4f9fd"/><text x="225" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="255" y="442" width="58" height="40" fill="#f4f9fd"/><text x="284" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="314" y="442" width="58" height="40" fill="#f4f9fd"/><text x="343" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="373" y="442" width="58" height="40" fill="#f4f9fd"/><text x="402" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="432" y="442" width="58" height="40" fill="#d4dee8"/><text x="461" y="467" fill="#1f3149" text-anchor="middle">0.01</text>
+<rect x="491" y="442" width="58" height="40" fill="#f4f9fd"/><text x="520" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="550" y="442" width="58" height="40" fill="#c1cedc"/><text x="579" y="467" fill="#1f3149" text-anchor="middle">0.03</text>
+<rect x="609" y="442" width="58" height="40" fill="#f4f9fd"/><text x="638" y="467" fill="#1f3149" text-anchor="middle">0.00</text>
+<rect x="668" y="442" width="58" height="40" fill="#13386b"/><text x="697" y="467" fill="#ffffff" text-anchor="middle">0.96</text>
+<text x="169" y="496" transform="rotate(-50 169 496)" text-anchor="end">T-shirt/top</text>
+<text x="228" y="496" transform="rotate(-50 228 496)" text-anchor="end">Trouser</text>
+<text x="287" y="496" transform="rotate(-50 287 496)" text-anchor="end">Pullover</text>
+<text x="346" y="496" transform="rotate(-50 346 496)" text-anchor="end">Dress</text>
+<text x="405" y="496" transform="rotate(-50 405 496)" text-anchor="end">Coat</text>
+<text x="464" y="496" transform="rotate(-50 464 496)" text-anchor="end">Sandal</text>
+<text x="523" y="496" transform="rotate(-50 523 496)" text-anchor="end">Shirt</text>
+<text x="582" y="496" transform="rotate(-50 582 496)" text-anchor="end">Sneaker</text>
+<text x="641" y="496" transform="rotate(-50 641 496)" text-anchor="end">Bag</text>
+<text x="700" y="496" transform="rotate(-50 700 496)" text-anchor="end">Ankle boot</text>
+<text x="430" y="571" text-anchor="middle">Predicted label</text>
+<text x="22" y="278" transform="rotate(-90 22 278)" text-anchor="middle">True label</text>
+</g>
+</svg>
